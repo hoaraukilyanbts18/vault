@@ -8,6 +8,10 @@ Le jeu suit le *Document de conception – jeu de dieu à cartes* : croyance com
 
 Il faut [Node.js](https://nodejs.org) (version 22 ou plus).
 
+**Le plus simple :** double-cliquer sur `Lancer le jeu.bat`. Il installe ce qu’il faut la première fois, lance le jeu et ouvre le navigateur.
+
+Sinon, dans un terminal :
+
 ```powershell
 npm install
 npm run dev
